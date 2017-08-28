@@ -9,7 +9,7 @@ This document describes how development should be done and how changes to the ap
 Trello Board: https://trello.com/b/y1HY1Yf8/work-scheduler  
 Trello Numbers Chrome Extension: https://chrome.google.com/webstore/detail/trello-card-numbers/kadpkdielickimifpinkknemjdipghaf?hl=en
 
-When starting a new development task, follow these instructions:
+##### When starting a new development task, follow these instructions:
 1. Move the card of the task from `To Do` to `In Progress`.
 2. Update your local `master` branch:  
 2.1 If you are not on the `master` branch, change to it with `git checkout master`.  
