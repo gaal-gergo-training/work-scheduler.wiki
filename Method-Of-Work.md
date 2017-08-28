@@ -6,7 +6,7 @@ This document describes how development should be done and how changes to the ap
 
 ### Links
 ---
-Trello Board: https://trello.com/b/y1HY1Yf8/work-scheduler
+Trello Board: https://trello.com/b/y1HY1Yf8/work-scheduler  
 Trello Numbers Chrome Extension: https://chrome.google.com/webstore/detail/trello-card-numbers/kadpkdielickimifpinkknemjdipghaf?hl=en
 
 When starting a new development task, follow these instructions:
